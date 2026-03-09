@@ -1,0 +1,17 @@
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+logs
+*.log
+
+# Build
+/dist
+/build
+
+# Dependências
+node_modules/
+.env
+.env.*
